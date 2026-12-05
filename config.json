@@ -58,6 +58,12 @@
           "type": "csv"
         }
       ]
+    },
+    {
+      "id": "building-rest-apis-with-fastapi",
+      "title": "Building REST APIs with FastAPI",
+      "description": "Creating a REST API with FastAPI: routes, validation, CRUD operations, and error handling",
+      "path": "assignments/building-rest-apis-with-fastapi"
     }
   ]
 }
