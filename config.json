@@ -64,6 +64,20 @@
       "title": "Building REST APIs with FastAPI",
       "description": "Creating a REST API with FastAPI: routes, validation, CRUD operations, and error handling",
       "path": "assignments/building-rest-apis-with-fastapi"
+    },
+    {
+      "id": "maze-solver",
+      "title": "Maze Solver with Breadth-First Search",
+      "description": "Use breadth-first search to solve mazes and find shortest paths",
+      "path": "assignments/maze-solver",
+      "dueDate": "2026-12-12",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
